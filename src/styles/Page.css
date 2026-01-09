@@ -1,0 +1,22 @@
+.page-container {
+  background-color: #E1F0D5;
+  min-height: calc(100vh - 80px);
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.page-title {
+  color: #3A6F2A;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.page-content {
+  color: #333;
+  font-size: 20px;
+  line-height: 1.6;
+  font-family: 'Open Sans', sans-serif;
+}
+
